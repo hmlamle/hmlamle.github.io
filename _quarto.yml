@@ -24,7 +24,7 @@ website:
     tools-collapse: true
 
   page-footer: 
-    left: © 2026 Hannah-Marie Lamle, made with <i class='fa-solid fa-heart'></i> using <i class='fa-brands fa-github'></i>, <i class='fa-brands fa-r-project'></i> and Quarto
+    left: © Hannah-Marie Lamle 2026, made with <i class='fa-solid fa-heart'></i> using <i class='fa-brands fa-github'></i>, <i class='fa-brands fa-r-project'></i> and Quarto
     right: 
       - icon: envelope
         href: mailto:hlaml001@fiu.edu

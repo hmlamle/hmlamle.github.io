@@ -12,6 +12,14 @@ body-classes: travel-page
 <div class="trip-container">
 
   <div class="trip-card">
+    <a href="NZ_fiji.qmd">
+      <img src="images/NZ/auckland.jpg" alt="ICRS cover page">
+      <div class="overlay"></div>
+      <h2>ICRS 2026 in New Zealand</h2>
+    </a>
+  </div>
+
+  <div class="trip-card">
     <a href="GCE.qmd">
       <img src="images/GCE/GCE_card.jpg" alt="Grand Canyon cover page">
       <div class="overlay"></div>
@@ -45,4 +53,5 @@ body-classes: travel-page
 
 </div>
 ```
+
 

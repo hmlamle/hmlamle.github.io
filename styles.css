@@ -11,7 +11,7 @@ body {
 
 .img-right {
   float: right;
-  margin: 20px auto;
+  margin: 10px, 0px, 20px, 50px;
   width: 40%;
   border-radius: 10px;
 }
@@ -109,7 +109,7 @@ body {
 
 
 .navbar-logo {
-    height: 150px !important;
+    height: 75px !important;
     width: auto !important;
     max-height: none !important;
     margin-left: 2em;
@@ -431,3 +431,18 @@ body.CR {
   color: white; 
   margin: 0;
 }
+
+/* -------------------------------------------------------------
+
+  /* ============= */
+/* NEW ZEALAND PAGE */
+  /* ============= */
+
+
+body.NZ {
+  background-color: #dcfaf4;
+  color: #234f46;
+}
+
+
+

@@ -1,0 +1,36 @@
+---
+title: "ICRS 2026 in New Zealand"
+format: html
+css: styles.css
+page-layout: full
+body-classes: NZ
+---
+
+Kia ora, Aotearoa! Hello, New Zealand! This trip was another one of my "trips of a lifetime" (until the next one comes along, ha!) that I have been looking forward to for over 2 years. I knew that I was absolutely going to make attending the International Coral Reef Symposium (ICRS) conference a non-negotiable for my graduate experience, since it only happens once every four years I only had this one opportunity. Thus, I had a lot of time to plan for it, and craft the most incredible itinerary. I attended the conference from Monday to Friday, July 20-24, and then spent until August 3rd in New Zealand. After that, I spent another 5 days in Fiji, because I may as well have a long layover at the most iconic island in the world! 
+
+![Myself posing in front of Mt. Cook (Aoraki) before driving to the trailhead for the Hooker Valley hike.](images/NZ/mt_cook.jpg){fig-align="center" style="width: 70vw; max-width: 100%; display: block; margin-left: auto; margin-right: auto;"}
+
+
+## ICRS conference
+
+![](images/NZ/icrs.jpg){.img-right}
+
+This was my most busy conference to date! I was incredibly fortunate to have half of my flight and my lodging for the conference paid for by the leftover funds from the Australia IRES program I did two years ago. Almost my entire cohort from that trip attended ICRS and stayed in the same Hostel, so it was amazing to reconnect and hang out with all of them, plus meet other people from other ICRS cohorts! In addition to that, I also am on the [ICRS SECC Early Career Researcher committee](https://coralreefsecc.org/ecr), but have had most of our committee and chapter meetings over zoom. So during this conference I also got to meet a lot of SECC members I had seen online but not in person, and that was so lovely! Plus catching up with old friends and mentors from Mote was even more of a joy. It was so cool to be able to feel like I am developing a community of researchers that I can contact for collaborations in the future. 
+
+I was assigned a poster during the conference, which I presented on Wednesday. It was well received, with a lot of people excited for my research, which was rejuvenating to hear! I also attended all of the talks and posters from others at FIU, including my own lab (Nico, Gina, Marianna and Val all had talks) and others. I went to many applicible talks to my resarch, and sat front-row in the trait-based assessments session! That was also special, because I knew every single person presenting and chairing the session from my reviews of the literature and personal connections. I brought a lot of knowledge and ideas home with me. Some of them may make it into my dissertation, and some of them are just neat thoughts, but regardless it was inspiring to be a part of such a like-minded group of individuals for the week. 
+
+In addition to attending the conference, I also did a lot of sightseeing of Auckland and tasting new foods and shopping! It was probably the best part of the conference (but don't tell my PI that!) I went to the All Blacks vs. Ireland rugby game, which was super cool and got to experience some New Zealand Maori culture! I also ate sooo much yummy food: I tried meat pies, had amazing Asian food, and also the best oysters I'd ever eaten. And ovbiously had fun in the nightlife scene too, with some awesome jazz bars and end of conference dance parties with my Australia group. It was such an amazing time to see old friends and make new ones! Until 2030, when I will reunite with everyone again in Rio de Janeiro, Brazil! 
+
+::: {layout-ncol=3}
+
+![Cheers at the rugby game!](images/NZ/rugby.jpg)
+
+![Me in front of my poster, ready for the session!](images/NZ/presenting.jpg)
+
+![Boats docked at the NZ maritime museum.](images/NZ/boats.jpg)
+
+:::
+
+## New Zealand Travels
+
+## Fiji Long Layover
