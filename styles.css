@@ -11,15 +11,21 @@ body {
 
 .img-right {
   float: right;
-  margin: 10px, 0px, 20px, 50px;
+  margin: 0px 0px 0px 20px;
   width: 40%;
+}
+
+.img-right img {
   border-radius: 10px;
 }
 
 .img-left {
   float: left;
-  margin: auto 20px;
+  margin: 0px 20px 0px 0px;
   width: 40%;
+}
+
+.img-left img {
   border-radius: 10px;
 }
 
@@ -440,9 +446,17 @@ body.CR {
 
 
 body.NZ {
-  background-color: #dcfaf4;
-  color: #234f46;
+  background-color: #3f1359;
+  color: #f4d1ff;
 }
 
 
+.img-map {
+  float: left;
+  margin: 0px 10px 0px 0px;
+  width: 60%;
+}
 
+.img-map img {
+  border-radius: 10px;
+}
